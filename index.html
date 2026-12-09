@@ -10,7 +10,7 @@
 <link rel="alternate" hreflang="en" href="https://russiandivers.team/en/">
 <link rel="alternate" hreflang="x-default" href="https://russiandivers.team/">
 <meta name="theme-color" content="#050810">
-<meta name="yandex-verification" content="08a13bb0a46ebb50" />
+<meta name="yandex-verification" content="08a13bb0a46ebb50">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" as="image" type="image/avif" imagesrcset="/img/photo3-480.avif 480w, /img/photo3-960.avif 960w" imagesizes="100vw" fetchpriority="high">
@@ -217,6 +217,63 @@ footer{background:var(--black);border-top:1px solid rgba(74,158,255,.1);padding:
 }
 
 .sticky-wa.show{transform:none}
+
+/* guides */
+.guides{background:var(--deep)}
+.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.guide{display:flex;flex-direction:column;text-decoration:none;background:var(--navy);border:1px solid rgba(74,158,255,.12);border-radius:14px;overflow:hidden;transition:transform .2s,border-color .2s}
+.guide:hover{transform:translateY(-3px);border-color:rgba(74,158,255,.4)}
+.guide picture img{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover}
+.guide div{padding:18px 18px 22px;display:flex;flex-direction:column;gap:8px}
+.guide b{font-size:15px;font-weight:600;line-height:1.35}
+.guide span{font-size:13px;color:var(--dim);line-height:1.5}
+
+/* article pages */
+.top-solid{position:sticky;background:rgba(5,8,16,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgba(74,158,255,.12);max-width:none}
+.btn-sm{padding:10px 18px;font-size:13px;box-shadow:none}
+.art-wrap{max-width:860px;padding-top:28px;padding-bottom:40px}
+.crumbs{font-size:12px;color:var(--dim);margin-bottom:22px}
+.crumbs a{color:var(--accent);text-decoration:none}
+.art h1{font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(36px,5vw,56px);line-height:1.05;margin-bottom:26px}
+.art-hero img{width:100%;aspect-ratio:16/9;height:auto;object-fit:cover;object-position:center 35%;border-radius:14px;margin-bottom:28px}
+.art h2{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:clamp(28px,3.6vw,38px);line-height:1.15;margin:48px 0 16px;scroll-margin-top:90px}
+.art h3{font-size:17px;font-weight:600;margin:28px 0 10px}
+.art p,.art li{font-size:16px;line-height:1.8;color:rgba(240,244,255,.82)}
+.art p{margin-bottom:14px}
+.art a:not(.btn-wa){color:var(--accent)}
+.art b{color:var(--white);font-weight:600}
+.a-lead{font-size:18px!important;color:var(--white)!important}
+.a-list,.a-steps{padding-left:22px;margin-bottom:16px}
+.a-list li,.a-steps li{margin-bottom:8px}
+.a-note{font-size:13px!important;color:var(--dim)!important}
+.a-table{overflow-x:auto;margin:16px 0 20px;border:1px solid rgba(74,158,255,.15);border-radius:12px}
+.a-table table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+.a-table th{background:var(--navy);text-align:left;font-weight:600;padding:12px 14px;font-size:13px}
+.a-table td{padding:12px 14px;border-top:1px solid rgba(240,244,255,.07);color:rgba(240,244,255,.85);vertical-align:top;line-height:1.5}
+.toc{background:var(--navy);border-radius:12px;padding:20px 24px;margin-bottom:28px}
+.toc b{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.toc ol{margin:10px 0 0 20px}
+.toc li{font-size:15px!important;margin:5px 0}
+.toc a{text-decoration:none}
+.a-cta{display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(135deg,#0d2040,#0a1628);border:1px solid rgba(74,158,255,.35);border-radius:16px;padding:24px 26px;margin:34px 0}
+.a-cta div{display:flex;flex-direction:column;gap:6px}
+.a-cta b{font-size:18px}
+.a-cta span{font-size:14px;color:var(--dim);line-height:1.5}
+.a-cta .btn-wa{flex-shrink:0}
+.art .faq-item p{color:var(--dim)}
+.related{padding:40px 0 20px}
+.related .guide-grid{grid-template-columns:repeat(3,1fr);margin-top:16px}
+.art-page footer{padding-bottom:100px}
+@media (max-width:900px){
+  .guide-grid{grid-template-columns:1fr 1fr}
+  .related .guide-grid{grid-template-columns:1fr}
+  .a-cta{flex-direction:column;align-items:stretch}
+  .top-solid .btn-sm{margin-left:auto}
+}
+@media (max-width:560px){
+  .guide-grid{grid-template-columns:1fr}
+  .art p,.art li{font-size:15px}
+}
 </style>
 </head>
 <body>
@@ -298,6 +355,7 @@ footer{background:var(--black);border-top:1px solid rgba(74,158,255,.1);padding:
   </div>
 </section>
 
+<section class="guides"><div class="container"><p class="section-label">Полезное</p><h2 class="section-title">Гид по <em>Нячангу</em></h2><div class="guide-grid"><a class="guide" href="/dayving-v-nyachange/"><picture><source type="image/avif" srcset="/img/photo3-480.avif 480w" sizes="(max-width: 900px) 50vw, 280px"><source type="image/webp" srcset="/img/photo3-480.webp 480w" sizes="(max-width: 900px) 50vw, 280px"><img src="/img/photo3-480.webp" alt="" class="" width="941" height="1672" loading="lazy" decoding="async"></picture><div><b>Дайвинг в Нячанге: цены, программы и что входит</b><span>Цены, программы, как проходит день и куда ныряют новички</span></div></a><a class="guide" href="/dayving-vo-vetname/"><picture><source type="image/avif" srcset="/img/photo1-480.avif 480w" sizes="(max-width: 900px) 50vw, 280px"><source type="image/webp" srcset="/img/photo1-480.webp 480w" sizes="(max-width: 900px) 50vw, 280px"><img src="/img/photo1-480.webp" alt="" class="" width="941" height="1672" loading="lazy" decoding="async"></picture><div><b>Дайвинг во Вьетнаме: где нырять и почему Нячанг</b><span>Нячанг, Кондао, Фукуок и другие места — сезоны и сравнение</span></div></a><a class="guide" href="/ostrova-nyachanga/"><picture><source type="image/avif" srcset="/img/photo2-480.avif 480w" sizes="(max-width: 900px) 50vw, 280px"><source type="image/webp" srcset="/img/photo2-480.webp 480w" sizes="(max-width: 900px) 50vw, 280px"><img src="/img/photo2-480.webp" alt="" class="" width="941" height="1672" loading="lazy" decoding="async"></picture><div><b>Северные и южные острова Нячанга</b><span>Хон Мун, Хон Там, остров Обезьян — где нырять, а где с детьми</span></div></a><a class="guide" href="/more-v-nyachange-po-mesyacam/"><picture><source type="image/avif" srcset="/img/photo4-480.avif 480w" sizes="(max-width: 900px) 50vw, 280px"><source type="image/webp" srcset="/img/photo4-480.webp 480w" sizes="(max-width: 900px) 50vw, 280px"><img src="/img/photo4-480.webp" alt="" class="" width="941" height="1672" loading="lazy" decoding="async"></picture><div><b>Море в Нячанге по месяцам</b><span>Температура воды, волны, видимость и сезон дождей</span></div></a></div></div></section>
 <section class="faq">
   <div class="container faq-wrap">
     <p class="section-label">Вопросы</p>
@@ -334,6 +392,7 @@ footer{background:var(--black);border-top:1px solid rgba(74,158,255,.1);padding:
           <li><a href="https://maps.app.goo.gl/Xuu7b8SE7FPveR7N6" target="_blank" rel="noopener">Google Maps</a></li>
         </ul>
       </div>
+      <div><div class="footer-col-title">Полезное</div><ul class="footer-links"><li><a href="/dayving-v-nyachange/">Дайвинг в Нячанге</a></li><li><a href="/dayving-vo-vetname/">Дайвинг во Вьетнаме</a></li><li><a href="/ostrova-nyachanga/">Северные и южные острова Нячанга</a></li><li><a href="/more-v-nyachange-po-mesyacam/">Море в Нячанге по месяцам</a></li></ul></div>
       <div>
         <div class="footer-col-title">Программы</div>
         <ul class="footer-links"><li><a href="#programs">Фан-дайвинг — $90</a></li><li><a href="#programs">С фото и видео — $120</a></li><li><a href="#programs">Снорклинг — $40</a></li><li><a href="#programs">Дайвинг (с сертификатом) — $80</a></li></ul>
